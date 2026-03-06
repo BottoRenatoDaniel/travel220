@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="travel220.css">
+    <title>Travel220 - Power Up Your Journey</title>
+    <style>
+        
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-name">Travel220</div>
+        <button id="mode-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <div class="main-content">
+        <div class="logo"><img src="logo.jpg" alt="this is he logo" class="logo-img"></div>
+        
+        <div class="motto">Power Up Your Journey</div>
+
+        <div class="device-info">
+            <h2>About the Device</h2>
+            <p>
+                The Travel220 is a revolutionary universal power solution designed for modern explorers. 
+                Whether you are hiking in the mountains or working in a remote city café, this high-capacity 
+                energy cell provides reliable power for all your digital tools. Lightweight, durable, 
+                and incredibly fast, it is more than just a battery—it is your ultimate travel companion.
+            </p>
+        </div>
+
+        <div class="survey-section">
+            <p>We are currently conducting market research to improve our product. We would appreciate it if you could take a moment to share your thoughts with us.</p>
+            
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3bzmCqNMep8fQt-OHeTQetRNVxeBogzEJ5M99NunVT7r77w/viewform?usp=sharing&ouid=118270318776110295565" class="start-btn">START SURVEY</a>
+        </div>
+    </div>
+
+    <script>
+        const btn = document.getElementById("mode-toggle");
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+            if (document.body.classList.contains("dark-mode")) {
+                btn.innerHTML = "☀️ Light Mode";
+            } else {
+                btn.innerHTML = "🌙 Dark Mode";
+            }
+        });
+    </script>
+
+    <div class="features">
+    <div class="feature-item">
+        <div class="feature-icon"><img src="earth.jpg" width="35px" height="35px" alt=""></div>
+        <div class="feature-text">Universal Support</div>
+    </div>
+    <div class="feature-item">
+        <div class="feature-icon"><img src="racket.jpeg" width="35px" height="35px" alt=""></div>
+        <div class="feature-text">Ultra Fast</div>
+    </div>
+    <div class="feature-item">
+        <div class="feature-icon"><img src="recycled.jpeg" width="35px" height="35px" alt=""></div>
+        <div class="feature-text">Eco-Friendly</div>
+    </div>
+</div>
+
+</body>
+</html>
